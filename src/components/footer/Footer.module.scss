@@ -1,0 +1,24 @@
+.footer {
+  border-top: 1px solid #e6e6e6;
+  padding: 14px 0;
+  background: #fff;
+  color: #333;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.95rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 16px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+}
+
+.loggedAs {
+  color: #555;
+  margin-left: 8px;
+  font-weight: 500;
+}
